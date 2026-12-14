@@ -1,26 +1,26 @@
 {
  "USD": {
-  "hours": 113369,
+  "hours": 113542,
   "from": 1388534400,
-  "to": 1796659200,
-  "lastClose": 47442.48,
+  "to": 1797282000,
+  "lastClose": 46348.16,
   "sources": [
    "bitstamp\r",
    "bitstamp"
   ],
-  "bytes": 772213
+  "bytes": 773737
  },
  "EUR": {
-  "hours": 113369,
+  "hours": 113542,
   "from": 1388534400,
-  "to": 1796659200,
-  "lastClose": 43686.48,
+  "to": 1797282000,
+  "lastClose": 43182.76,
   "sources": [
    "kraken\r",
    "bitstamp\r",
    "bitstamp"
   ],
-  "bytes": 769184
+  "bytes": 770746
  },
- "updated": 1796665830
+ "updated": 1797287823
 }
